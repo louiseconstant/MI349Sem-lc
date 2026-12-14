@@ -38,7 +38,7 @@ main {
 }
 
 .div1 {
-    grid-column: 1/ -1;
+    grid-column: auto;
 }
 
 .div3 {
@@ -46,7 +46,7 @@ main {
 }
 
 .div2 {
-    grid-column: 1/ -1;
+    grid-column: auto;
 }
 
 header {
