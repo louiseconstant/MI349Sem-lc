@@ -99,6 +99,13 @@ p {
     margin-bottom: 15px;
 }
 
+#projects p,
+.div3 p {
+    max-width: 400px;
+    width: 100%;
+    line-height: 1.6;
+}
+
 #about img {
     float: left;
     width: 400px;
